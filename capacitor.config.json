@@ -1,0 +1,8 @@
+{
+  "appId": "com.lumablock.arcade",
+  "appName": "LUMABLOCK",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#060917"
+  }
+}
